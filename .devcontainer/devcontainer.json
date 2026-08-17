@@ -1,10 +1,12 @@
 {
-        "name":"OpenFOAM",
-        "image":"opencfd/openfoam-default:latest",
-        "customizations":{
-                "vscode":{
-                        "extensions":["ms-vscode.cpptools"]
-                }       
-        },      
-        "postCreateCommand":"echo 'source /usr/lib/openfoam/openfoam*/etc/bashrc' >> ~/.bashrc"
+  "name": "OpenFOAM",
+  "image": "opencfd/openfoam-default:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ]
+    }
+  },
+  "postCreateCommand": "echo 'source /usr/lib/openfoam/openfoam*/etc/bashrc' >> ~/.bashrc"
 }
