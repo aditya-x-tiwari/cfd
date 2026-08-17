@@ -1,6 +1,13 @@
 {
   "name": "OpenFOAM",
   "image": "opencfd/openfoam-default:latest",
+
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/git-lfs:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+
   "customizations": {
     "vscode": {
       "extensions": [
@@ -8,5 +15,6 @@
       ]
     }
   },
-  "postCreateCommand": "echo 'source /usr/lib/openfoam/openfoam*/etc/bashrc' >> ~/.bashrc"
+
+  "postCreateCommand": "echo 'source /usr/lib/openfoam/openfoam*/etc/bashrc' >> ~/.bashrc && git config --global --add safe.directory /workspaces/cfd || true && git lfs install --force && gh auth setup-git || true"
 }
