@@ -1,6 +1,6 @@
 {
         "name":"OpenFOAM",
-        "image":"opencfd/openfoam-default:latest"
+        "image":"opencfd/openfoam-default:latest",
         "customizations":{
                 "vscode":{
                         "extensions":["ms-vscode.cpptools"]
